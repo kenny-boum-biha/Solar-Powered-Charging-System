@@ -1,0 +1,97 @@
+(footprint "Heatsink_Boyd_529701B02500G"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -1 -14 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6d412fc2-145f-450b-9e3f-fbfd82f74ebb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Heatsink_Boyd_529701B02500G"
+		(at 0 -5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "56680566-0bc8-46f2-9db2-1a16dcc1c5ba")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "56562295-6cfc-4880-b8c6-d230ab81fde5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5ef64cdf-65d5-4f5f-9803-6120f1a2333c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -21.5 -13.25)
+		(end 21.5 13.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "00f9d02c-b8f4-45d6-99b0-5feb038b4580")
+	)
+	(fp_rect
+		(start -20.955 -12.7)
+		(end 20.955 12.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e581fa1e-7034-4b8e-bb30-579fde4d2746")
+	)
+	(pad "" thru_hole circle
+		(at -12.7 0)
+		(size 4.5 4.5)
+		(drill 2.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6ca0d679-0a56-40da-9868-8948f177e9f6")
+	)
+	(pad "" thru_hole circle
+		(at 12.7 0)
+		(size 4.5 4.5)
+		(drill 2.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d8940b8f-6242-4e56-a0e2-a95155f1e19c")
+	)
+	(embedded_fonts no)
+)

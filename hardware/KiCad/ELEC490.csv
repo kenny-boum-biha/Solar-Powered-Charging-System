@@ -1,0 +1,24 @@
+Reference,Qty,Value,Datasheet,Manufacturer,MPN
+C1,1,200uF,, TDK,B25654A5207K001
+"C2,C7,C8,C9",4,330 µF,, Nippon Chemi-Con,EKYB101ELL331ML25S
+C3,1,1 µF,,Murata Manufacturing, GRM31CR71H105KA61L
+"C4,C5,C6",3,100 nF,, Murata Manufacturing,GRM21BR71H104KA01L
+D1,1,STPS80150CW,, STMicroelectronics,STPS80150CW
+"HS1,HS2",2,529701B02100G,,Boyd / Aavid, 529701B02100G
+"J1,J2",2,"TDPT 4/2-SC-6,35-ZB",, Phoenix Contact,1017514
+J3,1,PWM_IN,,Samtec,TSW-102-07-G-S
+J4,1,DRIVER_SUPPLY,,Samtec,TSW-102-07-G-S
+J5,1,SENSOR_I2C,,Samtec,TSW-104-07-G-S
+L1,1,220uH,,CWS — Coil Winding Specialist,EK55246-221M-50AH
+L2,1,5.6 µH,https://www.we-online.com/components/products/datasheet/7443557560.pdf,Würth Elektronik,7443557560
+Q1,1,IRFP4568PBF,, Infineon Technologies,IRFP4568PBF
+R1,1,10Ω,https://www.vishay.com/docs/20043/crcwhpe3.pdf,Vishay,CRCW120610R0FKEAHP
+"R2,R5,R6,R10,R11,R16",6,10 kΩ,,Yageo,RC0805FR-0710KL
+"R3,R4",2,4.7 kΩ,,Yageo,RC0805FR-074K7L
+"R7,R8",2,100 kΩ,,Yageo,RC0805FR-07100KL
+"R9,R15",2,1 kΩ,,Yageo,RC0805FR-071KL
+R12,1,22 kΩ,,Yageo,RC0805FR-0722KL
+"R13,R14",2,180 kΩ,,Yageo, RC0805FR-07180KL
+R17,1,0.02Ω,, Bourns / Riedon,MSR5-0R02F1
+U1,1,UCC27511ADBV,https://www.ti.com/lit/ds/symlink/ucc27511a.pdf,Texas Instruments,UCC27511ADBVR
+"U2,U3",2,ACS37800,,Allegro MicroSystems,ACS37800KMACTR-030B3-I2C
