@@ -1,0 +1,50 @@
+** Drc report for ELEC490.kicad_pcb **
+** Created on 2026-12-27T00:00:03 **
+** Report includes: Errors, Warnings **
+
+** Found 8 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(110.0000 mm, 153.0000 mm): Footprint HS1
+    @(104.5500 mm, 156.1200 mm): Footprint Q1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(104.5500 mm, 156.1200 mm): PTH pad 1 [/GATE_Q1] of Q1
+    @(110.0000 mm, 153.0000 mm): Footprint HS1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(110.0000 mm, 156.1200 mm): PTH pad 2 [/Boost power stage/SW] of Q1
+    @(110.0000 mm, 153.0000 mm): Footprint HS1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(115.4500 mm, 156.1200 mm): PTH pad 3 [/PGND] of Q1
+    @(110.0000 mm, 153.0000 mm): Footprint HS1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(154.0000 mm, 153.0000 mm): Footprint HS2
+    @(148.5500 mm, 156.1200 mm): Footprint D1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(148.5500 mm, 156.1200 mm): PTH pad 1 [/Boost power stage/SW] of D1
+    @(154.0000 mm, 153.0000 mm): Footprint HS2
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(154.0000 mm, 156.1200 mm): PTH pad 2 [/BOOST_RAW] of D1
+    @(154.0000 mm, 153.0000 mm): Footprint HS2
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(159.4500 mm, 156.1200 mm): PTH pad 3 [/Boost power stage/SW] of D1
+    @(154.0000 mm, 153.0000 mm): Footprint HS2
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

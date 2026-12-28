@@ -1,0 +1,24 @@
+ERC report (2026-12-27T13:14:32, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+
+***** Sheet /PV input and sensing/
+
+***** Sheet /Boost power stage/
+
+***** Sheet /Gate driver/
+[pin_to_pin]: Conflict problem between pins
+    ; warning (excluded)
+    @(154.94 mm, 130.81 mm): Symbol U1 Pin 2 [OUTH, Output, Line]
+    @(154.94 mm, 135.89 mm): Symbol U1 Pin 3 [OUTL, Output, Line]
+    Texas Instruments UCC27511A datasheet Figure 5-2 explicitly permits OUTH and OUTL tied together.
+
+***** Sheet /Output sensing and filter/
+
+***** Sheet /Mechanical/
+
+ ** ERC messages: 1  Errors 0  Warnings 1
+
+ ** Ignored checks:
+    - None

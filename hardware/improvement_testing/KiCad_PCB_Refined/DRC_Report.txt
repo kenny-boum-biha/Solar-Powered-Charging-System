@@ -1,0 +1,26 @@
+** Drc report for ELEC490.kicad_pcb **
+** Created on 2026-12-27T16:53:54 **
+** Report includes: Errors, Warnings **
+
+** Found 2 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(83.5000 mm, 173.0000 mm): Footprint HS1
+    @(86.6200 mm, 178.4500 mm): Footprint Q1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(117.5000 mm, 173.0000 mm): Footprint HS2
+    @(114.3800 mm, 167.5500 mm): Footprint D1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

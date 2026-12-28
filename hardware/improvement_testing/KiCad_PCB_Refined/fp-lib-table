@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "ELEC490_Custom") (type "KiCad") (uri "${KIPRJMOD}/ELEC490_Custom.pretty") (options "") (descr "")) (lib (name "Connector_ELEC490_Custom") (type "KiCad") (uri "${KIPRJMOD}/ELEC490_Custom.pretty") (options "") (descr "")))

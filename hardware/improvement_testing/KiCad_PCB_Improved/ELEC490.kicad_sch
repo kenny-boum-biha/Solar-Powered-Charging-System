@@ -1,0 +1,683 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7607dad5-da7d-47fb-af19-f1f62d1f2a26")
+	(paper "A4")
+	(title_block
+		(title "Solar-powered charging system — functional overview")
+	)
+	(lib_symbols)
+	(text "Solar-powered charging system"
+		(at 30 25 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "fee92cf4-2b18-48bb-8784-aac9b2b5646d")
+	)
+	(text "PV-to-battery boost converter"
+		(at 30 35 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "6e454423-df04-4639-aaf4-4d503cb8fab5")
+	)
+	(wire
+		(pts
+			(xy 35.56 60.96)
+			(xy 25.4 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af0253c8-5fc7-4ca0-8c90-906850a5892f")
+	)
+	(label "PGND"
+		(at 25.4 60.96 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "c948dfce-c8be-423f-8872-7ea945fa2c1f")
+	)
+	(wire
+		(pts
+			(xy 86.36 68.58)
+			(xy 96.52 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e710423-c150-4092-b0c2-f43fded1a053")
+	)
+	(label "3V3_SENSOR"
+		(at 96.52 68.58 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "592a3b5c-f683-46ad-8ea9-b06dbc559d9a")
+	)
+	(wire
+		(pts
+			(xy 86.36 76.2)
+			(xy 96.52 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d94fc7de-7e82-4b78-ae9c-9f11606aabcc")
+	)
+	(label "I2C_SDA"
+		(at 96.52 76.2 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "fc4fe4dd-98b5-4442-a977-55765eb299ba")
+	)
+	(wire
+		(pts
+			(xy 86.36 83.82)
+			(xy 96.52 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69026321-193a-4486-87ad-881852424202")
+	)
+	(label "I2C_SCL"
+		(at 96.52 83.82 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "2188c587-eee0-44be-8900-3e34211ecbe5")
+	)
+	(sheet
+		(at 35.56 55.88)
+		(size 50.8 45.72)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f3af952f-d90e-45e0-b4bc-37e9a8a97430")
+		(property "Sheetname" "PV input and sensing"
+			(at 35.56 55.118 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PV_Input.kicad_sch"
+			(at 35.56 102.362 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ELEC490"
+				(path "/7607dad5-da7d-47fb-af19-f1f62d1f2a26"
+					(page "2")
+				)
+			)
+		)
+		(pin "PGND" bidirectional
+			(at 35.56 60.96 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "2a828c65-8c05-41c8-b8ba-a252a7435d37")
+		)
+		(pin "PV_PLUS" bidirectional
+			(at 86.36 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "a7985459-8808-4320-a9de-5c8476d6f489")
+		)
+		(pin "3V3_SENSOR" bidirectional
+			(at 86.36 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2c31e6b1-0001-49d6-a99c-eb236cc3b982")
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 86.36 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c152cb07-ddd5-4070-a3f6-463932c1ba68")
+		)
+		(pin "I2C_SCL" bidirectional
+			(at 86.36 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1c674fe2-11b3-453f-b448-5c48b090f8ab")
+		)
+	)
+	(wire
+		(pts
+			(xy 121.92 68.58)
+			(xy 111.76 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0d92068-53ed-4a88-bd37-26452965ae1b")
+	)
+	(label "GATE_Q1"
+		(at 111.76 68.58 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "5fc87500-7e48-4ce1-a7e2-80b7b0a33ae3")
+	)
+	(wire
+		(pts
+			(xy 121.92 76.2)
+			(xy 111.76 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7c05ac3-a163-4deb-87be-7f68e33e4d91")
+	)
+	(label "PGND"
+		(at 111.76 76.2 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "550c674d-e404-49a4-aef6-f68319522a0b")
+	)
+	(sheet
+		(at 121.92 55.88)
+		(size 50.8 45.72)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c6b4203b-7172-4e72-98ae-b927efc7ab18")
+		(property "Sheetname" "Boost power stage"
+			(at 121.92 55.118 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Boost_Power.kicad_sch"
+			(at 121.92 102.362 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ELEC490"
+				(path "/7607dad5-da7d-47fb-af19-f1f62d1f2a26"
+					(page "3")
+				)
+			)
+		)
+		(pin "PV_PLUS" bidirectional
+			(at 121.92 60.96 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "fccb2c65-79ca-48ff-b9ee-803d1d4fe600")
+		)
+		(pin "GATE_Q1" bidirectional
+			(at 121.92 68.58 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "a1e8d2d1-cad2-4655-ba95-f1099ada81bb")
+		)
+		(pin "PGND" bidirectional
+			(at 121.92 76.2 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "36a7111c-1d81-4547-affe-54ca69063c1c")
+		)
+		(pin "BOOST_RAW" bidirectional
+			(at 172.72 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ff354b82-55da-454e-9345-f37402199fe8")
+		)
+	)
+	(wire
+		(pts
+			(xy 121.92 130.81)
+			(xy 111.76 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd7e6793-42bd-41f2-8e44-0132880015be")
+	)
+	(label "PGND"
+		(at 111.76 130.81 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "d2dbb652-10fa-4c96-8ff9-ab5bc066c8d6")
+	)
+	(wire
+		(pts
+			(xy 172.72 130.81)
+			(xy 182.88 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3980911-8f03-454f-baf4-464ef07150a8")
+	)
+	(label "GATE_Q1"
+		(at 182.88 130.81 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "b878f8df-1631-473c-8fcb-ea779cd0afd8")
+	)
+	(sheet
+		(at 121.92 125.73)
+		(size 50.8 38.1)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "361e87af-aa51-43ea-a391-f743fc3fca49")
+		(property "Sheetname" "Gate driver"
+			(at 121.92 124.968 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Gate_Driver.kicad_sch"
+			(at 121.92 164.592 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ELEC490"
+				(path "/7607dad5-da7d-47fb-af19-f1f62d1f2a26"
+					(page "4")
+				)
+			)
+		)
+		(pin "PGND" bidirectional
+			(at 121.92 130.81 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "d9f9275a-f516-4574-92e6-3b961e821f93")
+		)
+		(pin "GATE_Q1" bidirectional
+			(at 172.72 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2d51e5f3-7360-4d68-b9d8-05afec5553fa")
+		)
+	)
+	(wire
+		(pts
+			(xy 208.28 68.58)
+			(xy 198.12 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "285c2d96-8a01-4971-9936-c9eb06e8f49e")
+	)
+	(label "3V3_SENSOR"
+		(at 198.12 68.58 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "9e0d2b4a-3c22-4280-9002-6e1c3a10554a")
+	)
+	(wire
+		(pts
+			(xy 208.28 76.2)
+			(xy 198.12 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92a317ea-7001-4d36-9c9e-490c96fd92e1")
+	)
+	(label "I2C_SDA"
+		(at 198.12 76.2 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "71a9b7c1-7791-4671-8b52-5b90f8bcbc76")
+	)
+	(wire
+		(pts
+			(xy 208.28 83.82)
+			(xy 198.12 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f199516-8099-4e88-8d20-7a01e1e5a49f")
+	)
+	(label "I2C_SCL"
+		(at 198.12 83.82 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "e949749d-405f-4e83-b54f-7a7f20cbf7fc")
+	)
+	(wire
+		(pts
+			(xy 208.28 91.44)
+			(xy 198.12 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87c1dea4-6f3a-4788-bc05-f5fa058157d8")
+	)
+	(label "PGND"
+		(at 198.12 91.44 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "581e7ed0-f162-49f0-9ede-8d01723ad2fd")
+	)
+	(sheet
+		(at 208.28 55.88)
+		(size 50.8 45.72)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2e94cc71-5ea5-4e45-9ecc-d27baa26c303")
+		(property "Sheetname" "Output sensing and filter"
+			(at 208.28 55.118 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Charge_Output.kicad_sch"
+			(at 208.28 102.362 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ELEC490"
+				(path "/7607dad5-da7d-47fb-af19-f1f62d1f2a26"
+					(page "5")
+				)
+			)
+		)
+		(pin "BOOST_RAW" bidirectional
+			(at 208.28 60.96 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "11aa7eb6-9bd9-41be-bb90-25645d9feb49")
+		)
+		(pin "3V3_SENSOR" bidirectional
+			(at 208.28 68.58 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "8cfde382-365d-49ed-b822-b878e77c80cf")
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 208.28 76.2 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "332a23a4-802b-4107-b112-85d4844af0c4")
+		)
+		(pin "I2C_SCL" bidirectional
+			(at 208.28 83.82 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "cb39f680-1978-4786-93b5-e5f439de222b")
+		)
+		(pin "PGND" bidirectional
+			(at 208.28 91.44 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "d5ed0c6c-9610-4c69-9a7c-60b2b1130c75")
+		)
+	)
+	(sheet
+		(at 35.56 125.73)
+		(size 50.8 27.94)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f4f093d0-d7e3-4d8f-8e02-f345ae672010")
+		(property "Sheetname" "Mechanical"
+			(at 35.56 124.968 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Mechanical.kicad_sch"
+			(at 35.56 154.43200000000002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ELEC490"
+				(path "/7607dad5-da7d-47fb-af19-f1f62d1f2a26"
+					(page "6")
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 86.36 60.96)
+			(xy 121.92 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a8ff403-d65d-4ad8-a19a-a8104250cf02")
+	)
+	(label "PV_PLUS"
+		(at 86.36 60.96 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "c103726c-1084-4da8-b11c-ca0f213e6f7c")
+	)
+	(wire
+		(pts
+			(xy 172.72 60.96)
+			(xy 208.28 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1239f5fa-b089-4bdc-b400-d6baa44dc018")
+	)
+	(label "BOOST_RAW"
+		(at 172.72 60.96 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "c805a7cd-de49-43ed-b705-c63ecb5b7c02")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

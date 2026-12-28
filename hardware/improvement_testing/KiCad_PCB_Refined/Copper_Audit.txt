@@ -1,0 +1,35 @@
+Current layout: front foreign-copper and selected power-geometry audit
+Zone cross sections (horizontal filled copper widths)
+180 /PV_PLUS [(57.5, 71.49)] total 13.99
+124 /BOOST_RAW [(132.8, 138.89000000000001)] total 6.09
+124 /Output sensing and filter/SENSOR_OUT [(143.77, 157.49)] total 13.72
+140 /BOOST_RAW [(140.5, 148.99)] total 8.49
+140 /Output sensing and filter/SENSOR_OUT [(152.0, 157.49)] total 5.49
+
+tmp/pcb_electrical/orig.kicad_pcb
+SW filled area (mm2): 775.74 Q1 drain-D1 nearest anode pad (mm): 38.55
+Q1 gate-R1 pad distance (mm): 13.81 routed length (mm): 14.77
+U1 VDD-C4 pad distance (mm): 5.77 routed length (mm): 6.74
+U1 closest output-R1 pad distance (mm): 2.9
+tmp/pcb_abcd/before.kicad_pcb
+SW filled area (mm2): 504.9 Q1 drain-D1 nearest anode pad (mm): 28.29
+Q1 gate-R1 pad distance (mm): 13.16 routed length (mm): 14.45
+U1 VDD-C4 pad distance (mm): 4.45 routed length (mm): 6.2
+U1 closest output-R1 pad distance (mm): 4.69
+outputs/KiCad_PCB_Refined/ELEC490.kicad_pcb
+SW filled area (mm2): 504.9 Q1 drain-D1 nearest anode pad (mm): 28.29
+Q1 gate-R1 pad distance (mm): 11.34 routed length (mm): 11.82
+U1 VDD-C4 pad distance (mm): 2.46 routed length (mm): 2.65
+U1 closest output-R1 pad distance (mm): 2.96
+44 original footprints, original values, references, pad-net assignments: exact match.
+Section /Boost power stage/SW x 90 width 5.8 mm; copper-only R 0.0425 mohm/mm (20C, nominal 2 oz); loss 10 A 4.25 mW/mm
+Section /Boost power stage/SW y 156 width 6.0 mm; copper-only R 0.0411 mohm/mm (20C, nominal 2 oz); loss 10 A 4.11 mW/mm
+Section /BOOST_RAW x 114.4 width 4.7 mm; copper-only R 0.0524 mohm/mm (20C, nominal 2 oz); loss 10 A 5.24 mW/mm
+Section /BOOST_RAW y 124 width 6.1 mm; copper-only R 0.0404 mohm/mm (20C, nominal 2 oz); loss 10 A 4.04 mW/mm
+Section /Output sensing and filter/SENSOR_OUT y 140 width 5.5 mm; copper-only R 0.0448 mohm/mm (20C, nominal 2 oz); loss 10 A 4.48 mW/mm
+Section /PV_PLUS y 180 width 14.0 mm; copper-only R 0.0176 mohm/mm (20C, nominal 2 oz); loss 10 A 1.76 mW/mm
+U2/U3 primary pin banks: 4 x 0.60 mm, 2.40 mm combined nominal pad width; 0.1026 mOhm/mm, 10.26 mW/mm at 10 A if balanced.
+Screening geometry only: actual RMS currents, finished copper thickness, constrictions at plated holes, junction/lead heating, nearby power losses and cooling affect actual temperature rise.
+10 A is a screening scenario alone, not a validated operating current or IPC-2152 rating.
+
+Latest heatsink review: no trace, via, footprint placement, pad dimension or net assignment changes; switch zone area unchanged at 504.90 mm². All four heatsink solder pads have at least 1.0 mm clearance to filled ground copper. See README.
