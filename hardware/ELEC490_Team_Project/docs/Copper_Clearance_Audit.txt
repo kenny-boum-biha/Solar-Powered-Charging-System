@@ -1,0 +1,19 @@
+Front filled pour-to-pour spacing
+1.000 /BOOST_RAW /Output sensing and filter/SENSOR_OUT
+1.002 /Output sensing and filter/FILTER_IN /Output sensing and filter/SENSOR_OUT
+1.008 /BOOST_RAW /Boost power stage/SW
+1.500 /PV input and sensing/PV_IN_RAW /PV_PLUS
+10.036 /BOOST_RAW /Output sensing and filter/FILTER_IN
+12.500 /Boost power stage/SW /PV_PLUS
+Minimum calculated front pour-to-pour gap: 1.0 mm
+
+Rear filled pour-to-pour spacing
+1.000 /Output sensing and filter/SENSOR_OUT /PGND
+1.000 /BOOST_RAW /PGND
+1.000 /PGND /PV_PLUS
+1.000 /PGND /PV input and sensing/PV_IN_RAW
+1.170 /PV input and sensing/PV_IN_RAW /PV_PLUS
+1.170 /BOOST_RAW /Output sensing and filter/SENSOR_OUT
+Minimum calculated rear pour-to-pour gap: 1.0 mm
+
+Heatsink HS1/HS2: all four plated pad-to-rear-PGND gaps measured 1.000 mm (previously 0.500 mm). Pad clearance 1.0 mm and custom clearance rule on both layers.

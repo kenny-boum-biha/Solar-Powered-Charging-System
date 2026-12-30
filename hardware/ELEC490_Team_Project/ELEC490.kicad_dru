@@ -1,0 +1,14 @@
+(version 1)
+# Preliminary design targets: front zones have explicit 1 mm clearance.
+# Retain 0.5 mm ground pour spacing to ordinary low-voltage traces.
+# The rear ground plane must stay 1 mm away from the high-power nets.
+(rule "Rear power to ground pour clearance"
+  (layer "B.Cu")
+  (constraint clearance (min 1.0mm))
+  (condition "A.Type == 'Zone' && A.NetName == '/PGND' && (B.NetName == '/PV_PLUS' || B.NetName == '/PV input and sensing/PV_IN_RAW' || B.NetName == '/Boost power stage/SW' || B.NetName == '/BOOST_RAW' || B.NetName == '/Output sensing and filter/SENSOR_OUT' || B.NetName == '/Output sensing and filter/FILTER_IN' || B.NetName == '/Output sensing and filter/CHG_OUT')"))
+
+# Metal heatsink solder pins may be electrically live if a mounting interface is not insulating.
+# Keep the selected 1.0 mm copper spacing on both layers; this is not safety certification.
+(rule "Heatsink solder-pin copper clearance"
+  (constraint clearance (min 1.0mm))
+  (condition "A.Type == 'Pad' && (A.Reference == 'HS1' || A.Reference == 'HS2')"))

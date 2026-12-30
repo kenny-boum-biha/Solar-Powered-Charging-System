@@ -1,0 +1,19 @@
+ERC report (2026-12-29T19:55:38, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /PV input and sensing/
+
+***** Sheet /Boost power stage/
+
+***** Sheet /Gate driver/
+
+***** Sheet /Output sensing and filter/
+
+***** Sheet /Mechanical/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - None
