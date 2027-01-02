@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "PCB2") (type "KiCad") (uri "${KIPRJMOD}/PCB2.pretty") (options "") (descr ""))
+)
