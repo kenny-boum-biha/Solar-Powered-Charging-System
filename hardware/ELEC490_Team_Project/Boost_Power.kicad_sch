@@ -1621,7 +1621,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-247-3_Vertical"
+		(property "Footprint" "ELEC490_Custom:TO-247-3_Vertical_Drill2.0mm"
 			(at 133.35 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -1726,7 +1726,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-247-3_Vertical"
+		(property "Footprint" "ELEC490_Custom:TO-247-3_Vertical_Drill2.0mm"
 			(at 135.89 53.34 0)
 			(hide yes)
 			(show_name no)

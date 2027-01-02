@@ -1,0 +1,393 @@
+{
+  "version": 1,
+  "board": "ELEC490.kicad_pcb",
+  "output_dir": "thermal_sim",
+  "case": "Boost_Thermal_Analysis",
+  "materials": {
+    "copper_k": 398,
+    "dielectric_k": {
+      "dielectric 1": 0.3
+    },
+    "via_plating": 0.025,
+    "via_fill_k": 0,
+    "pth_fill_k": 58,
+    "finish": "hasl",
+    "mask_k": 0.25
+  },
+  "geometry": {
+    "copper_source": "kicad",
+    "nets": {
+      "mode": "all"
+    },
+    "include_tracks": true,
+    "include_zones": true,
+    "include_vias": true,
+    "custom_pads": true,
+    "region": null,
+    "solder_mask": "board",
+    "layer_thickness": {}
+  },
+  "body_outline": "fab",
+  "sources": [
+    {
+      "ref": "L1",
+      "power": 2.829,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 58,
+        "h": 58,
+        "cx": 0,
+        "cy": 0,
+        "t": 34,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    },
+    {
+      "ref": "C9",
+      "power": 0.119,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 15.9989,
+        "h": 15.9978,
+        "cx": 3.7506,
+        "cy": -0.0009,
+        "t": 25,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    },
+    {
+      "ref": "L2",
+      "power": 0.279,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 18.3,
+        "h": 18.2,
+        "cx": 0,
+        "cy": 0,
+        "t": 8.9,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    },
+    {
+      "ref": "C7",
+      "power": 0.119,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 15.9989,
+        "h": 15.9978,
+        "cx": 3.7506,
+        "cy": -0.0009,
+        "t": 25,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    },
+    {
+      "ref": "R1",
+      "power": 0.09,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 3.2,
+        "h": 1.6,
+        "cx": 0,
+        "cy": 0,
+        "t": 0.55,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    },
+    {
+      "ref": "U2",
+      "power": 0.333,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 10.3,
+        "h": 10.3,
+        "cx": 0,
+        "cy": 0,
+        "t": 2.75,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    },
+    {
+      "ref": "Q1",
+      "power": 10.612,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 15.9,
+        "h": 5.03,
+        "cx": 5.45,
+        "cy": -0.185,
+        "t": 25.27,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    },
+    {
+      "ref": "C8",
+      "power": 0.119,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 15.9989,
+        "h": 15.9978,
+        "cx": 3.7506,
+        "cy": -0.0009,
+        "t": 25,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    },
+    {
+      "ref": "C2",
+      "power": 0.119,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 15.9989,
+        "h": 15.9978,
+        "cx": 3.7506,
+        "cy": -0.0009,
+        "t": 25,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    },
+    {
+      "ref": "D1",
+      "power": 4.592,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 15.9,
+        "h": 5.03,
+        "cx": 5.45,
+        "cy": -0.185,
+        "t": 25.27,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    },
+    {
+      "ref": "U1",
+      "power": 0.021,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 2.8,
+        "h": 2.9,
+        "cx": 0,
+        "cy": 0,
+        "t": 1.55,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    },
+    {
+      "ref": "R17",
+      "power": 0.985,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 24.3,
+        "h": 6,
+        "cx": 10.15,
+        "cy": 0,
+        "t": 25.4,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    },
+    {
+      "ref": "U3",
+      "power": 0.1,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 10.3,
+        "h": 10.3,
+        "cx": 0,
+        "cy": 0,
+        "t": 2.75,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    },
+    {
+      "ref": "C1",
+      "power": 0.000168,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 85,
+        "h": 49.5,
+        "cx": 15.5,
+        "cy": 20.25,
+        "t": 40.5,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    },
+    {
+      "ref": "J1",
+      "power": 0.217,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 14,
+        "h": 21.25,
+        "cx": 6.75,
+        "cy": -10.375,
+        "t": 23.4,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    },
+    {
+      "ref": "J2",
+      "power": 0.0384,
+      "preset": "smd_package",
+      "contact": "pads",
+      "body": {
+        "w": 14,
+        "h": 21.25,
+        "cx": 6.75,
+        "cy": -10.375,
+        "t": 23.4,
+        "k": 20
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58
+      }
+    }
+  ],
+  "boundaries": [
+    {
+      "name": "Natural convection + radiation",
+      "type": "convection",
+      "h_mode": "natural",
+      "h": 10,
+      "emissivity": 0.9,
+      "surfaces": [
+        "top_cu",
+        "top_bare",
+        "bottom_cu",
+        "bottom_bare",
+        "edges",
+        "sources_sides",
+        "src_C9_top",
+        "src_R1_top",
+        "src_C8_top",
+        "src_U1_top",
+        "src_C1_top",
+        "src_J2_top",
+        "src_U3_top",
+        "src_C7_top",
+        "src_L1_top",
+        "src_J1_top",
+        "src_R17_top",
+        "src_C2_top",
+        "src_U2_top",
+        "src_L2_top"
+      ]
+    },
+    {
+      "name": "Heatsinks",
+      "type": "convection",
+      "h": 1924,
+      "emissivity": 0,
+      "surfaces": [
+        "src_Q1_top",
+        "src_D1_top"
+      ]
+    }
+  ],
+  "ambient_C": 25,
+  "solver": {
+    "linear_tolerance": "auto",
+    "study": {
+      "type": "general"
+    }
+  },
+  "mesh": {
+    "fine": 0.1,
+    "copper": 0.5,
+    "max": 3,
+    "copper_far": 1,
+    "grade_mm": [
+      3,
+      15
+    ],
+    "per_part": true
+  },
+  "method": "voxel",
+  "currents": [],
+  "airflow": {
+    "enabled": false,
+    "inlet": "-x",
+    "method": "simulation",
+    "speed_m_s": 2
+  },
+  "parts_override": {
+    "C1": {
+      "t": 5
+    }
+  }
+}
