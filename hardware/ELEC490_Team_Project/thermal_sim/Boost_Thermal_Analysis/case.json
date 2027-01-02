@@ -1,0 +1,1901 @@
+{
+ "case": "Boost_Thermal_Analysis",
+ "method": "voxel",
+ "engine": "voxel",
+ "bcs": [
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 5.7302110042695045,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "top_bare_open"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:top_bare_open",
+   "h_natural": 5.7302110042695045
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 2.9698451450872705,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "bottom_bare_open"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:bottom_bare_open",
+   "h_natural": 2.9698451450872705
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 22.485397689444433,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "edges"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:edges",
+   "h_natural": 22.485397689444433
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 5.974709835736871,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_L1_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_L1_sides",
+   "h_natural": 5.974709835736871
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 5.668872181620623,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_C9_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_C9_sides",
+   "h_natural": 5.668872181620623
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 9.378585140692529,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_L2_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_L2_sides",
+   "h_natural": 9.378585140692529
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 5.751188304710877,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_C7_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_C7_sides",
+   "h_natural": 5.751188304710877
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 61.29274659909068,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_R1_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_R1_sides",
+   "h_natural": 61.29274659909068
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 18.24586760945263,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_U2_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_U2_sides",
+   "h_natural": 18.24586760945263
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 9.389685760307861,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_Q1_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_Q1_sides",
+   "h_natural": 9.389685760307861
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 5.853500272560562,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_C8_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_C8_sides",
+   "h_natural": 5.853500272560562
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 5.915884315917458,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_C2_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_C2_sides",
+   "h_natural": 5.915884315917458
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 8.059452577237545,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_D1_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_D1_sides",
+   "h_natural": 8.059452577237545
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 28.81572538322329,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_U1_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_U1_sides",
+   "h_natural": 28.81572538322329
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 7.086319680964561,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_R17_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_R17_sides",
+   "h_natural": 7.086319680964561
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 17.113782433268096,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_U3_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_U3_sides",
+   "h_natural": 17.113782433268096
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 3.966449802326162,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_C1_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_C1_sides",
+   "h_natural": 3.966449802326162
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 5.946953766423935,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_J1_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_J1_sides",
+   "h_natural": 5.946953766423935
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 5.4617189758860585,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_J2_sides"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_J2_sides",
+   "h_natural": 5.4617189758860585
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 8.889349451311858,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_C9_top"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_C9_top",
+   "h_natural": 8.889349451311858
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 22.61949096387565,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_R1_top"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_R1_top",
+   "h_natural": 22.61949096387565
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 9.216402877975383,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_C8_top"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_C8_top",
+   "h_natural": 9.216402877975383
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 19.4863095854799,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_U1_top"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_U1_top",
+   "h_natural": 19.4863095854799
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 5.067337013597378,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_C1_top"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_C1_top",
+   "h_natural": 5.067337013597378
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 8.148200434371546,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_J2_top"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_J2_top",
+   "h_natural": 8.148200434371546
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 10.503085511009896,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_U3_top"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_U3_top",
+   "h_natural": 10.503085511009896
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 9.035315138952726,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_C7_top"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_C7_top",
+   "h_natural": 9.035315138952726
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 7.648389642548484,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_L1_top"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_L1_top",
+   "h_natural": 7.648389642548484
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 9.0391741887685,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_J1_top"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_J1_top",
+   "h_natural": 9.0391741887685
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 13.1781866113973,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_R17_top"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_R17_top",
+   "h_natural": 13.1781866113973
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 9.326750759929295,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_C2_top"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_C2_top",
+   "h_natural": 9.326750759929295
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 11.808840249975578,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_U2_top"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_U2_top",
+   "h_natural": 11.808840249975578
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 9.563566158782079,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "src_L2_top"
+   ],
+   "part": "exposed",
+   "bc_type": "convection",
+   "nat_key": "0:src_L2_top",
+   "h_natural": 9.563566158782079
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 6.189796845716489,
+   "emissivity": 0.1,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "top_cu_open"
+   ],
+   "part": "exposed copper",
+   "bc_type": "convection",
+   "nat_key": "0:top_cu_open",
+   "h_natural": 6.189796845716489
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 3.280157611913925,
+   "emissivity": 0.1,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "bottom_cu_open"
+   ],
+   "part": "exposed copper",
+   "bc_type": "convection",
+   "nat_key": "0:bottom_cu_open",
+   "h_natural": 3.280157611913925
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 5.8451380934997745,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "top_cu"
+   ],
+   "part": "masked",
+   "R_mask": 4e-05,
+   "bc_type": "convection",
+   "nat_key": "0:top_cu",
+   "h_natural": 5.84650503867239
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 5.325581819548165,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "top_bare"
+   ],
+   "part": "masked",
+   "R_mask": 4e-05,
+   "bc_type": "convection",
+   "nat_key": "0:top_bare",
+   "h_natural": 5.326716534137449
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 2.731392421294325,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "bottom_cu"
+   ],
+   "part": "masked",
+   "R_mask": 4e-05,
+   "bc_type": "convection",
+   "nat_key": "0:bottom_cu",
+   "h_natural": 2.7316908740843564
+  },
+  {
+   "name": "Natural convection + radiation",
+   "type": "convection",
+   "h_mode": "natural",
+   "h": 2.6210510014659003,
+   "emissivity": 0.9,
+   "surfaces": [
+    "top_cu",
+    "top_bare",
+    "bottom_cu",
+    "bottom_bare",
+    "edges",
+    "sources_sides",
+    "src_C9_top",
+    "src_R1_top",
+    "src_C8_top",
+    "src_U1_top",
+    "src_C1_top",
+    "src_J2_top",
+    "src_U3_top",
+    "src_C7_top",
+    "src_L1_top",
+    "src_J1_top",
+    "src_R17_top",
+    "src_C2_top",
+    "src_U2_top",
+    "src_L2_top"
+   ],
+   "groups": [
+    "bottom_bare"
+   ],
+   "part": "masked",
+   "R_mask": 4e-05,
+   "bc_type": "convection",
+   "nat_key": "0:bottom_bare",
+   "h_natural": 2.6213258266132207
+  },
+  {
+   "name": "Heatsinks",
+   "type": "convection",
+   "h": 1924,
+   "emissivity": 0,
+   "surfaces": [
+    "src_Q1_top",
+    "src_D1_top"
+   ],
+   "groups": [
+    "src_Q1_top",
+    "src_D1_top"
+   ],
+   "part": null,
+   "bc_type": "convection"
+  }
+ ],
+ "ambient_C": 25.0,
+ "natural_h": {
+  "0:top_bare_open": 5.7302110042695045,
+  "0:bottom_bare_open": 2.9698451450872705,
+  "0:edges": 22.485397689444433,
+  "0:src_L1_sides": 5.974709835736871,
+  "0:src_C9_sides": 5.668872181620623,
+  "0:src_L2_sides": 9.378585140692529,
+  "0:src_C7_sides": 5.751188304710877,
+  "0:src_R1_sides": 61.29274659909068,
+  "0:src_U2_sides": 18.24586760945263,
+  "0:src_Q1_sides": 9.389685760307861,
+  "0:src_C8_sides": 5.853500272560562,
+  "0:src_C2_sides": 5.915884315917458,
+  "0:src_D1_sides": 8.059452577237545,
+  "0:src_U1_sides": 28.81572538322329,
+  "0:src_R17_sides": 7.086319680964561,
+  "0:src_U3_sides": 17.113782433268096,
+  "0:src_C1_sides": 3.966449802326162,
+  "0:src_J1_sides": 5.946953766423935,
+  "0:src_J2_sides": 5.4617189758860585,
+  "0:src_C9_top": 8.889349451311858,
+  "0:src_R1_top": 22.61949096387565,
+  "0:src_C8_top": 9.216402877975383,
+  "0:src_U1_top": 19.4863095854799,
+  "0:src_C1_top": 5.067337013597378,
+  "0:src_J2_top": 8.148200434371546,
+  "0:src_U3_top": 10.503085511009896,
+  "0:src_C7_top": 9.035315138952726,
+  "0:src_L1_top": 7.648389642548484,
+  "0:src_J1_top": 9.0391741887685,
+  "0:src_R17_top": 13.1781866113973,
+  "0:src_C2_top": 9.326750759929295,
+  "0:src_U2_top": 11.808840249975578,
+  "0:src_L2_top": 9.563566158782079,
+  "0:top_cu_open": 6.189796845716489,
+  "0:bottom_cu_open": 3.280157611913925,
+  "0:top_cu": 5.84650503867239,
+  "0:top_bare": 5.326716534137449,
+  "0:bottom_cu": 2.7316908740843564,
+  "0:bottom_bare": 2.6213258266132207
+ },
+ "grid": "231 x 167 x 418 = 16,125,186 cells; dx 0.3-0.8 mm, dy 0.475-0.792 mm, dz 50 um-0.18 mm",
+ "voxel": {
+  "cell_mm": 0.8,
+  "dz_dielectric_mm": 0.2,
+  "dz_part_mm": 0.1,
+  "cell_part_mm": 0.0,
+  "grading": 1.25,
+  "margin_mm": 1.0,
+  "dz_part_max_mm": 0.0,
+  "auto": {
+   "cell_mm": 0.8,
+   "wanted_mm": 0.1,
+   "why": "the heat leaves U1's pad 6 through copper 0.24 mm wide on F.Cu (a track, spokes or a neck) / 2.5 cells across",
+   "cells": 16125186,
+   "max_cells": 19069673,
+   "coarsened": {
+    "from_mm": 0.1,
+    "cells": 922301952
+   },
+   "driver": "U1",
+   "kind": "copper"
+  }
+ },
+ "timing": {
+  "raster": 1.5878312920685858,
+  "surfaces": 1.0370412919437513,
+  "assemble": 6.651413665036671,
+  "solve": 113.66496700176504,
+  "total": 123.15686233399902
+ },
+ "gpu": "metal",
+ "frame": {
+  "cx": 92.0,
+  "cy": 141.0
+ },
+ "project": {
+  "version": 1,
+  "board": "ELEC490.kicad_pcb",
+  "output_dir": "thermal_sim",
+  "case": "Boost_Thermal_Analysis",
+  "materials": {
+   "copper_k": 398,
+   "dielectric_k": {
+    "dielectric 1": 0.3
+   },
+   "via_plating": 0.025,
+   "via_fill_k": 0,
+   "pth_fill_k": 58,
+   "finish": "hasl",
+   "mask_k": 0.25
+  },
+  "geometry": {
+   "copper_source": "kicad",
+   "nets": {
+    "mode": "all"
+   },
+   "include_tracks": true,
+   "include_zones": true,
+   "include_vias": true,
+   "custom_pads": true,
+   "region": null,
+   "solder_mask": "board",
+   "layer_thickness": {}
+  },
+  "body_outline": "fab",
+  "sources": [
+   {
+    "ref": "L1",
+    "power": 2.829,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 58,
+     "h": 58,
+     "cx": 0,
+     "cy": 0,
+     "t": 34,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   },
+   {
+    "ref": "C9",
+    "power": 0.119,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 15.9989,
+     "h": 15.9978,
+     "cx": 3.7506,
+     "cy": -0.0009,
+     "t": 25,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   },
+   {
+    "ref": "L2",
+    "power": 0.279,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 18.3,
+     "h": 18.2,
+     "cx": 0,
+     "cy": 0,
+     "t": 8.9,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   },
+   {
+    "ref": "C7",
+    "power": 0.119,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 15.9989,
+     "h": 15.9978,
+     "cx": 3.7506,
+     "cy": -0.0009,
+     "t": 25,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   },
+   {
+    "ref": "R1",
+    "power": 0.09,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 3.2,
+     "h": 1.6,
+     "cx": 0,
+     "cy": 0,
+     "t": 0.55,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   },
+   {
+    "ref": "U2",
+    "power": 0.333,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 10.3,
+     "h": 10.3,
+     "cx": 0,
+     "cy": 0,
+     "t": 2.75,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   },
+   {
+    "ref": "Q1",
+    "power": 10.612,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 15.9,
+     "h": 5.03,
+     "cx": 5.45,
+     "cy": -0.185,
+     "t": 25.27,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   },
+   {
+    "ref": "C8",
+    "power": 0.119,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 15.9989,
+     "h": 15.9978,
+     "cx": 3.7506,
+     "cy": -0.0009,
+     "t": 25,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   },
+   {
+    "ref": "C2",
+    "power": 0.119,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 15.9989,
+     "h": 15.9978,
+     "cx": 3.7506,
+     "cy": -0.0009,
+     "t": 25,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   },
+   {
+    "ref": "D1",
+    "power": 4.592,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 15.9,
+     "h": 5.03,
+     "cx": 5.45,
+     "cy": -0.185,
+     "t": 25.27,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   },
+   {
+    "ref": "U1",
+    "power": 0.021,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 2.8,
+     "h": 2.9,
+     "cx": 0,
+     "cy": 0,
+     "t": 1.55,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   },
+   {
+    "ref": "R17",
+    "power": 0.985,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 24.3,
+     "h": 6,
+     "cx": 10.15,
+     "cy": 0,
+     "t": 25.4,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   },
+   {
+    "ref": "U3",
+    "power": 0.1,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 10.3,
+     "h": 10.3,
+     "cx": 0,
+     "cy": 0,
+     "t": 2.75,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   },
+   {
+    "ref": "C1",
+    "power": 0.000168,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 85,
+     "h": 49.5,
+     "cx": 15.5,
+     "cy": 20.25,
+     "t": 40.5,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   },
+   {
+    "ref": "J1",
+    "power": 0.217,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 14,
+     "h": 21.25,
+     "cx": 6.75,
+     "cy": -10.375,
+     "t": 23.4,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   },
+   {
+    "ref": "J2",
+    "power": 0.0384,
+    "preset": "smd_package",
+    "contact": "pads",
+    "body": {
+     "w": 14,
+     "h": 21.25,
+     "cx": 6.75,
+     "cy": -10.375,
+     "t": 23.4,
+     "k": 20
+    },
+    "attach": {
+     "t": 0.05,
+     "k": 58
+    }
+   }
+  ],
+  "boundaries": [
+   {
+    "name": "Natural convection + radiation",
+    "type": "convection",
+    "h_mode": "natural",
+    "h": 10,
+    "emissivity": 0.9,
+    "surfaces": [
+     "top_cu",
+     "top_bare",
+     "bottom_cu",
+     "bottom_bare",
+     "edges",
+     "sources_sides",
+     "src_C9_top",
+     "src_R1_top",
+     "src_C8_top",
+     "src_U1_top",
+     "src_C1_top",
+     "src_J2_top",
+     "src_U3_top",
+     "src_C7_top",
+     "src_L1_top",
+     "src_J1_top",
+     "src_R17_top",
+     "src_C2_top",
+     "src_U2_top",
+     "src_L2_top"
+    ]
+   },
+   {
+    "name": "Heatsinks",
+    "type": "convection",
+    "h": 1924,
+    "emissivity": 0,
+    "surfaces": [
+     "src_Q1_top",
+     "src_D1_top"
+    ]
+   }
+  ],
+  "ambient_C": 25,
+  "solver": {
+   "linear_tolerance": "auto",
+   "study": {
+    "type": "general"
+   }
+  },
+  "mesh": {
+   "fine": 0.1,
+   "copper": 0.5,
+   "max": 3,
+   "copper_far": 1,
+   "grade_mm": [
+    3,
+    15
+   ],
+   "per_part": true
+  },
+  "method": "voxel",
+  "currents": [],
+  "airflow": {
+   "enabled": false,
+   "inlet": "-x",
+   "method": "simulation",
+   "speed_m_s": 2
+  },
+  "parts_override": {
+   "C1": {
+    "t": 5
+   }
+  }
+ }
+}

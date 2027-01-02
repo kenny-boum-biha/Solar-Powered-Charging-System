@@ -1,0 +1,309 @@
+{
+ "board": "/Users/nad/Documents/GitHub/Solar-Powered-Charging-System/hardware/ELEC490_Team_Project/ELEC490.kicad_pcb",
+ "parts": {
+  "H4": {
+   "source": "no 3D model in the footprint"
+  },
+  "R10": {
+   "w": 2.0,
+   "h": 1.2,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.45,
+   "source": "3D model: R_0805_2012Metric.step"
+  },
+  "L1": {
+   "source": "no 3D model in the footprint"
+  },
+  "R8": {
+   "w": 2.0,
+   "h": 1.2,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.45,
+   "source": "3D model: R_0805_2012Metric.step"
+  },
+  "C9": {
+   "w": 15.9989,
+   "h": 15.9978,
+   "cx": 3.7506,
+   "cy": -0.0009,
+   "t": 16.0,
+   "source": "3D model: CP_Radial_D16.0mm_P7.50mm.step"
+  },
+  "R9": {
+   "w": 2.0,
+   "h": 1.2,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.45,
+   "source": "3D model: R_0805_2012Metric.step"
+  },
+  "R14": {
+   "w": 2.0,
+   "h": 1.2,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.45,
+   "source": "3D model: R_0805_2012Metric.step"
+  },
+  "J1": {
+   "source": "no 3D model in the footprint"
+  },
+  "J2": {
+   "source": "no 3D model in the footprint"
+  },
+  "C5": {
+   "w": 2.0,
+   "h": 1.25,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 1.25,
+   "source": "3D model: C_0805_2012Metric.step"
+  },
+  "R3": {
+   "w": 2.0,
+   "h": 1.2,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.45,
+   "source": "3D model: R_0805_2012Metric.step"
+  },
+  "R15": {
+   "w": 2.0,
+   "h": 1.2,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.45,
+   "source": "3D model: R_0805_2012Metric.step"
+  },
+  "HS1": {
+   "source": "no 3D model in the footprint"
+  },
+  "J3": {
+   "w": 2.54,
+   "h": 5.08,
+   "cx": 0.0,
+   "cy": 1.27,
+   "t": 8.54,
+   "source": "3D model: PinHeader_1x02_P2.54mm_Vertical.step"
+  },
+  "R2": {
+   "w": 2.0,
+   "h": 1.2,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.45,
+   "source": "3D model: R_0805_2012Metric.step"
+  },
+  "H1": {
+   "source": "no 3D model in the footprint"
+  },
+  "L2": {
+   "source": "path variable ${WE_3DMODEL_DIR} is not defined (set it in Tool locations \u203a 3D model folders)"
+  },
+  "R11": {
+   "w": 2.0,
+   "h": 1.2,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.45,
+   "source": "3D model: R_0805_2012Metric.step"
+  },
+  "J5": {
+   "w": 2.54,
+   "h": 10.16,
+   "cx": 0.0,
+   "cy": 3.81,
+   "t": 8.54,
+   "source": "3D model: PinHeader_1x04_P2.54mm_Vertical.step"
+  },
+  "H2": {
+   "source": "no 3D model in the footprint"
+  },
+  "C7": {
+   "w": 15.9989,
+   "h": 15.9978,
+   "cx": 3.7506,
+   "cy": -0.0009,
+   "t": 16.0,
+   "source": "3D model: CP_Radial_D16.0mm_P7.50mm.step"
+  },
+  "C3": {
+   "w": 3.2,
+   "h": 1.6,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 1.6,
+   "source": "3D model: C_1206_3216Metric.step"
+  },
+  "C1": {
+   "source": "no 3D model in the footprint"
+  },
+  "R13": {
+   "w": 2.0,
+   "h": 1.2,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.45,
+   "source": "3D model: R_0805_2012Metric.step"
+  },
+  "R7": {
+   "w": 2.0,
+   "h": 1.2,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.45,
+   "source": "3D model: R_0805_2012Metric.step"
+  },
+  "HS2": {
+   "source": "no 3D model in the footprint"
+  },
+  "H3": {
+   "source": "no 3D model in the footprint"
+  },
+  "R12": {
+   "w": 2.0,
+   "h": 1.2,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.45,
+   "source": "3D model: R_0805_2012Metric.step"
+  },
+  "R1": {
+   "w": 3.2,
+   "h": 1.6,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.55,
+   "source": "3D model: R_1206_3216Metric.step"
+  },
+  "U2": {
+   "w": 10.3,
+   "h": 10.3,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 2.75,
+   "source": "3D model: SOIC-16W_7.5x10.3mm_P1.27mm.step"
+  },
+  "J4": {
+   "w": 2.54,
+   "h": 5.08,
+   "cx": 0.0,
+   "cy": 1.27,
+   "t": 8.54,
+   "source": "3D model: PinHeader_1x02_P2.54mm_Vertical.step"
+  },
+  "R16": {
+   "w": 2.0,
+   "h": 1.2,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.45,
+   "source": "3D model: R_0805_2012Metric.step"
+  },
+  "C4": {
+   "w": 2.0,
+   "h": 1.25,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 1.25,
+   "source": "3D model: C_0805_2012Metric.step"
+  },
+  "R5": {
+   "w": 2.0,
+   "h": 1.2,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.45,
+   "source": "3D model: R_0805_2012Metric.step"
+  },
+  "Q1": {
+   "w": 15.9,
+   "h": 5.03,
+   "cx": 5.45,
+   "cy": -0.185,
+   "t": 25.27,
+   "source": "3D model: TO-247-3_Vertical.step"
+  },
+  "R6": {
+   "w": 2.0,
+   "h": 1.2,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.45,
+   "source": "3D model: R_0805_2012Metric.step"
+  },
+  "C8": {
+   "w": 15.9989,
+   "h": 15.9978,
+   "cx": 3.7506,
+   "cy": -0.0009,
+   "t": 16.0,
+   "source": "3D model: CP_Radial_D16.0mm_P7.50mm.step"
+  },
+  "C2": {
+   "w": 15.9989,
+   "h": 15.9978,
+   "cx": 3.7506,
+   "cy": -0.0009,
+   "t": 16.0,
+   "source": "3D model: CP_Radial_D16.0mm_P7.50mm.step"
+  },
+  "R4": {
+   "w": 2.0,
+   "h": 1.2,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 0.45,
+   "source": "3D model: R_0805_2012Metric.step"
+  },
+  "C6": {
+   "w": 2.0,
+   "h": 1.25,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 1.25,
+   "source": "3D model: C_0805_2012Metric.step"
+  },
+  "D1": {
+   "w": 15.9,
+   "h": 5.03,
+   "cx": 5.45,
+   "cy": -0.185,
+   "t": 25.27,
+   "source": "3D model: TO-247-3_Vertical.step"
+  },
+  "U1": {
+   "w": 2.8,
+   "h": 2.9,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 1.55,
+   "source": "3D model: SOT-23-6.step"
+  },
+  "R17": {
+   "source": "no 3D model in the footprint"
+  },
+  "U3": {
+   "w": 10.3,
+   "h": 10.3,
+   "cx": 0.0,
+   "cy": 0.0,
+   "t": 2.75,
+   "source": "3D model: SOIC-16W_7.5x10.3mm_P1.27mm.step"
+  }
+ },
+ "summary": "32 parts sized from 3D models, 1 not found, 11 without a model (1 s)",
+ "hints": [],
+ "vars": {
+  "KICAD5_3DMODEL_DIR": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels",
+  "KICAD6_3DMODEL_DIR": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels",
+  "KICAD7_3DMODEL_DIR": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels",
+  "KICAD8_3DMODEL_DIR": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels",
+  "KICAD9_3DMODEL_DIR": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels",
+  "KICAD10_3DMODEL_DIR": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels",
+  "KICAD11_3DMODEL_DIR": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels",
+  "KISYS3DMOD": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels"
+ }
+}
